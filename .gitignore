@@ -1,0 +1,17 @@
+# Папки сборки
+bin/
+obj/
+
+# Настройки среды
+*.user
+*.suo
+*.env
+
+# Секретные ключи
+appsettings.Secret.json
+
+# Логи
+*.log
+
+# Папка Visual Studio
+.vs/
